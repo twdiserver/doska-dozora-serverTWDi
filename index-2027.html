@@ -640,16 +640,8 @@
 </div>
 
 <!-- Подключаем счетчик (project-name изменен на 2027) -->
-<script>
-    fetch('https://api.countapi.xyz/hit/twdi-server/doska-pozora-2027')
-        .then(response => response.json())
-        .then(data => {
-            document.getElementById('views').textContent = data.value;
-        })
-        .catch(() => {
-            document.getElementById('views').textContent = '—';
-        });
-</script>
+<script src="https://unpkg.com/siteviews@2.1.2/dist/index.js" type="application/javascript" scriptfor="siteviews" project-name="doska-pozora-2027" output-element-id="views"></script>
+
 <script>
     function steamIdToProfileUrl(steamId) {
         const parts = steamId.split(':');
