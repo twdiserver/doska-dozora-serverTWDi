@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>Доска позора 2027 — TWDi</title>
+    <link href="https://fonts.googleapis.com/css2?family=Saira+Condensed:wght@300;900&display=swap" rel="stylesheet">
+    <style>
+        /* ... ВСТАВЬ СЮДА ВСЕ СТИЛИ ИЗ ТЕКУЩЕГО ФАЙЛА ... */
+        /* (Стили не меняются, они полностью подходят) */
+    </style>
+</head>
+<body>
+
+<!-- ============================================================
+     ЗАСТАВКА — TWDi INTRO 5s
+     ============================================================ -->
+<div id="splash">
+    <div class="screen">
+        <div class="grain"></div>
+        <div class="vignette"></div>
+        <div class="content">
+            <div class="logo-wrap">
+                <div class="logo-block">
+                    <span class="t">T</span><span class="w">W</span><span class="d">D</span><span class="i">i</span>
+                </div>
+                <div class="logo-reflection">
+                    <span class="t">T</span><span class="w">W</span><span class="d">D</span><span class="i">i</span>
+                </div>
+            </div>
+            <div class="credits">
+                <div class="divider"></div>
+                <div class="created">created by</div>
+                <div class="nick">Mr. Di</div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- ============================================================
+     ОСНОВНОЙ КОНТЕНТ
+     ============================================================ -->
+<div id="main-content" class="hidden">
+    <div class="container">
+        <h1>🧟 ДОСКА ПОЗОРА 2027 🧟</h1>
+        <div class="subtitle">TWDi · Античит-мониторинг · <span>SMAC + Lilac</span> · 01.01 – 00.00.2027</div>
+
+        <div class="intro-block">
+            <p>
+                Это <strong>публичный список нарушителей</strong> игровых серверов <strong>TWDi</strong> 
+                (Left 4 Dead 2) за 2027 год. Все игроки в таблице были <strong>автоматически пойманы</strong> 
+                серверными античитами <strong>SMAC</strong> и <strong>Lilac</strong> 
+                на использовании читов, макросов или запрещённых настроек.
+            </p>
+        </div>
+
+        <div class="views-counter">
+            👁️ Просмотров: <span id="views">Загрузка...</span>
+        </div>
+
+        <div class="table-wrap">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Дата</th>
+                        <th>Никнейм</th>
+                        <th>SteamID</th>
+                        <th>Нарушение</th>
+                        <th>Античит</th>
+                        <th>Результат</th>
+                        <th>Репорт</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <!-- СЮДА БУДЕМ ДОБАВЛЯТЬ НОВЫЕ ЗАПИСИ С 1 ЯНВАРЯ -->
+                    
+                </tbody>
+            </table>
+        </div>
+
+        <!-- ===== ПРИЗЫВ ВНИЗУ ===== -->
+        <div class="report-block">
+            <div class="title">🧟💀 ОЧИСТИМ ИГРУ ОТ ЧИТЕРОВ! 💀🧟</div>
+            <div class="step"><strong>1.</strong> Нажми <strong>«📋 Репорт»</strong> рядом с нарушителем — скопируется готовый текст жалобы.</div>
+            <div class="step"><strong>2.</strong> Нажми на <strong>никнейм</strong> нарушителя — перейди в его профиль Steam. Далее <strong>«Ещё» → «Пожаловаться»</strong> → выбери <strong>«Пользователь использует читы»</strong> → <strong>«Запросить проверку этого аккаунта»</strong>.</div>
+            <div class="step"><strong>3.</strong> Вставь скопированный текст в поле описания и отправь.</div>
+            <div class="step" style="margin-top:10px; font-size:16px;">
+                <span class="highlight-red">⚡ ЧЕМ БОЛЬШЕ ЖАЛОБ — ТЕМ ВЫШЕ ШАНС, ЧТО VALVE ЗАБЛОКИРУЕТ АККАУНТ ЧИТЕРА! ⚡</span>
+            </div>
+            <div class="step" style="margin-top:8px; font-size:13px; color:#656d76;">
+                Одна жалоба — капля. Тысяча жалоб — бан. Не будь равнодушным.
+            </div>
+        </div>
+
+        <div class="footer-note">
+            ⚡ <strong>Всего записей:</strong> 0 · <strong>Банов:</strong> 0 · <strong>Подозрений:</strong> 0 · <strong>Киков:</strong> 0 · <strong>Врем. банов:</strong> 0 · <strong>Детектов без бана:</strong> 0<br>
+            © 2027 · TWDi Античит-мониторинг · Все нарушители занесены в «Доску позора»
+        </div>
+    </div>
+</div>
+
+<script src="https://unpkg.com/siteviews@2.1.2/dist/index.js" type="application/javascript" scriptfor="siteviews" project-name="doska-pozora-2027" output-element-id="views"></script>
+
+<script>
+    // ... ВСТАВЬ СЮДА ВСЕ СКРИПТЫ (steamIdToProfileUrl, копирование репортов, заставка) ИЗ ТЕКУЩЕГО ФАЙЛА ...
+    // Обрати внимание: в скрипте siteviews я поменял project-name на "doska-pozora-2027",
+    // чтобы счетчик просмотров считался отдельно для новой доски.
+</script>
+
+</body>
+</html>
